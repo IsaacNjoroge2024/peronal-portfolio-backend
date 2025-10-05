@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.isaacnjoroge.portfolio.service.ContactServiceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-10-05T17:02:18.850Z" hostname="ISAACN" time="0.313">
+  <properties/>
+  <testcase name="saveContactMessage_ShouldSaveSuccessfully_WhenUnderRateLimit()" classname="dev.isaacnjoroge.portfolio.service.ContactServiceTest" time="0.304"/>
+  <testcase name="saveContactMessage_ShouldThrowRateLimitException_WhenOverRateLimit()" classname="dev.isaacnjoroge.portfolio.service.ContactServiceTest" time="0.008"/>
+  <system-out><![CDATA[2025-10-05T20:02:19.133+03:00  INFO 18708 --- [    Test worker] d.i.portfolio.service.ContactService     : Contact message saved from: john@example.com
+2025-10-05T20:02:19.162+03:00  WARN 18708 --- [    Test worker] d.i.portfolio.service.ContactService     : Rate limit exceeded for email: john@example.com
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

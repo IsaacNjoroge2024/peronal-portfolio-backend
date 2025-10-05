@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.28.xsd">
+
+    <changeSet id="insert-projects" author="isaac">
+        <insert tableName="projects">
+            <column name="title" value="Task Flow Manager"/>
+            <column name="description" value="A comprehensive task management application with real-time collaboration features."/>
+            <column name="status" value="COMPLETED"/>
+            <column name="live_url" value="https://taskflow-demo.isaacnjoroge.dev"/>
+            <column name="github_url" value="https://github.com/isaacnjoroge/task-manager"/>
+        </insert>
+        <insert tableName="projects">
+            <column name="title" value="AI-Powered CMS"/>
+            <column name="description" value="Next-generation content management system with AI-driven content creation and optimization."/>
+            <column name="status" value="COMING_SOON"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="insert-project-technologies" author="isaac">
+        <insert tableName="project_technologies">
+            <column name="project_id" value="1"/>
+            <column name="technologies" value="React"/>
+        </insert>
+        <insert tableName="project_technologies">
+            <column name="project_id" value="1"/>
+            <column name="technologies" value="Spring Boot"/>
+        </insert>
+        <insert tableName="project_technologies">
+            <column name="project_id" value="1"/>
+            <column name="technologies" value="PostgreSQL"/>
+        </insert>
+        <insert tableName="project_technologies">
+            <column name="project_id" value="2"/>
+            <column name="technologies" value="Python"/>
+        </insert>
+        <insert tableName="project_technologies">
+            <column name="project_id" value="2"/>
+            <column name="technologies" value="FastAPI"/>
+        </insert>
+        <insert tableName="project_technologies">
+            <column name="project_id" value="2"/>
+            <column name="technologies" value="Next.js"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="insert-skills" author="isaac">
+        <insert tableName="skills">
+            <column name="name" value="Java"/>
+            <column name="category" value="BACKEND"/>
+            <column name="proficiency" value="90"/>
+        </insert>
+        <insert tableName="skills">
+            <column name="name" value="Spring Boot"/>
+            <column name="category" value="BACKEND"/>
+            <column name="proficiency" value="85"/>
+        </insert>
+        <insert tableName="skills">
+            <column name="name" value="MySQL"/>
+            <column name="category" value="BACKEND"/>
+            <column name="proficiency" value="80"/>
+        </insert>
+        <insert tableName="skills">
+            <column name="name" value="React"/>
+            <column name="category" value="FRONTEND"/>
+            <column name="proficiency" value="75"/>
+        </insert>
+        <insert tableName="skills">
+            <column name="name" value="TypeScript"/>
+            <column name="category" value="FRONTEND"/>
+            <column name="proficiency" value="80"/>
+        </insert>
+        <insert tableName="skills">
+            <column name="name" value="AWS"/>
+            <column name="category" value="TOOLS"/>
+            <column name="proficiency" value="70"/>
+        </insert>
+        <insert tableName="skills">
+            <column name="name" value="Docker"/>
+            <column name="category" value="TOOLS"/>
+            <column name="proficiency" value="65"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="insert-experience" author="isaac">
+        <insert tableName="experiences">
+            <column name="company" value="Silverbirch Studios"/>
+            <column name="position" value="Backend Software Engineer"/>
+            <column name="description" value="Developing and maintaining scalable backend systems for diverse clients including healthcare insurance platforms serving multiple providers and patients."/>
+            <column name="start_date" value="2024-01-01"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="insert-experience-achievements" author="isaac">
+        <insert tableName="experience_achievements">
+            <column name="experience_id" value="1"/>
+            <column name="achievements" value="Architected critical security features ensuring HIPAA compliance"/>
+        </insert>
+        <insert tableName="experience_achievements">
+            <column name="experience_id" value="1"/>
+            <column name="achievements" value="Built robust ETL pipelines for seamless data integration across healthcare systems"/>
+        </insert>
+        <insert tableName="experience_achievements">
+            <column name="experience_id" value="1"/>
+            <column name="achievements" value="Implemented Redis caching solutions improving response times by 40%"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="insert-experience-technologies" author="isaac">
+        <insert tableName="experience_technologies">
+            <column name="experience_id" value="1"/>
+            <column name="technologies" value="Java"/>
+        </insert>
+        <insert tableName="experience_technologies">
+            <column name="experience_id" value="1"/>
+            <column name="technologies" value="Spring Boot"/>
+        </insert>
+        <insert tableName="experience_technologies">
+            <column name="experience_id" value="1"/>
+            <column name="technologies" value="MySQL"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

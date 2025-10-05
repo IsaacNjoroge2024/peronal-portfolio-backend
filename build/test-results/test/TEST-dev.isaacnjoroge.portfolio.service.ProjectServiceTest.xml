@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.isaacnjoroge.portfolio.service.ProjectServiceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-05T17:02:19.289Z" hostname="ISAACN" time="0.041">
+  <properties/>
+  <testcase name="getAllProjects_ShouldReturnProjectDTOs_WhenProjectsExist()" classname="dev.isaacnjoroge.portfolio.service.ProjectServiceTest" time="0.041"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

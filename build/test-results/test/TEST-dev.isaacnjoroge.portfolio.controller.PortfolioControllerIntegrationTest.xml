@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.isaacnjoroge.portfolio.controller.PortfolioControllerIntegrationTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-10-05T17:02:18.798Z" hostname="ISAACN" time="0.041">
+  <properties/>
+  <testcase name="getProjects_ShouldReturnProjectList()" classname="dev.isaacnjoroge.portfolio.controller.PortfolioControllerIntegrationTest" time="0.025"/>
+  <testcase name="getSkills_ShouldReturnSkillsByCategory()" classname="dev.isaacnjoroge.portfolio.controller.PortfolioControllerIntegrationTest" time="0.01"/>
+  <testcase name="health_ShouldReturnOk()" classname="dev.isaacnjoroge.portfolio.controller.PortfolioControllerIntegrationTest" time="0.004"/>
+  <system-out><![CDATA[2025-10-05T20:02:18.466+03:00  INFO 18708 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [dev.isaacnjoroge.portfolio.controller.PortfolioControllerIntegrationTest]: PortfolioControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-05T20:02:18.475+03:00  INFO 18708 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration dev.isaacnjoroge.portfolio.PortfolioApplication for test class dev.isaacnjoroge.portfolio.controller.PortfolioControllerIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-10-05T20:02:18.503+03:00  INFO 18708 --- [    Test worker] i.p.c.PortfolioControllerIntegrationTest : Starting PortfolioControllerIntegrationTest using Java 21.0.8 with PID 18708 (started by User in C:\Users\User\Personal Portfolio Website\peronal-portfolio-backend)
+2025-10-05T20:02:18.504+03:00  INFO 18708 --- [    Test worker] i.p.c.PortfolioControllerIntegrationTest : No active profile set, falling back to 1 default profile: "default"
+2025-10-05T20:02:18.789+03:00  INFO 18708 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-10-05T20:02:18.790+03:00  INFO 18708 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-10-05T20:02:18.790+03:00  INFO 18708 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-10-05T20:02:18.796+03:00  INFO 18708 --- [    Test worker] i.p.c.PortfolioControllerIntegrationTest : Started PortfolioControllerIntegrationTest in 0.316 seconds (process running for 3.569)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
