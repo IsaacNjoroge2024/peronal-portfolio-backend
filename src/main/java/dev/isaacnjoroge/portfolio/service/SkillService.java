@@ -2,7 +2,6 @@ package dev.isaacnjoroge.portfolio.service;
 
 import dev.isaacnjoroge.portfolio.dto.SkillDTO;
 import dev.isaacnjoroge.portfolio.model.Skill;
-import dev.isaacnjoroge.portfolio.model.SkillCategory;
 import dev.isaacnjoroge.portfolio.repository.SkillRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
